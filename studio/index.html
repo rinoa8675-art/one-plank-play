@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>외나무다리</title>
+<meta name="claude:search" content="외나무다리(One Plank)는 어둠 속 통나무 하나 위에서 얼굴과 주먹만 보이는 상대와 싸우는 1인칭 실사풍 복싱 게임이다. 잽·훅·어퍼컷·가드·위빙으로 다섯 상대를 차례로 떨어뜨린다. 얼굴이 실제 살처럼 눌리고 출렁이며 다친 자리가 남는다. PC와 휴대폰에서 한다. First-person realistic boxing game, 3D fighting.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="어둠 속 통나무 하나 위에서 얼굴과 주먹만 보이는 1인칭 복싱">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="외나무다리 · One Plank"><meta property="og:description" content="둘 중 하나만 건넌다. 어둠 속 1인칭 복싱"><meta property="og:type" content="website"><meta property="og:image" content="https://rinoa8675-art.github.io/one-plank-play/cover.jpg"><meta property="og:url" content="https://rinoa8675-art.github.io/one-plank-play/"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="assets/f-ko-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div id="pads" aria-hidden="true"><i id="padL"><b></b></i><i id="padR"><b></b></i></div>
+  <div id="hud"><div class="me"><i class="hp"><b></b><u></u></i><i class="st"><b></b></i></div><div class="op"><i class="hp"><b></b><u></u></i></div></div>
+  <button id="pause" aria-label="pause"></button>
+  <div id="cue"></div><div id="combo"></div>
+  <div id="big"></div><div id="sub"></div><div id="tip"></div><div id="skip"></div>
+  <div id="pick"></div>
+  <div id="menu"></div>
+  <div id="load"><p></p><i><b></b></i></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
