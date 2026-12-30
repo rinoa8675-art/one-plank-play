@@ -142,3 +142,4 @@ button:focus-visible{outline:1px solid var(--bone);outline-offset:6px}
 #cue .l.go{left:calc(-31*var(--u))}#cue .r.go{left:calc(31*var(--u))}
 #cue .l.go,#cue .r.go,#cue .r.g,#cue .l.g{top:calc(-11*var(--u))}#stage:has(#les *) #cue .l.go,#stage:has(#les *) #cue .l.g{top:calc(12.5*var(--u))}
 #stage:has(#les *) #cue .c.go{top:calc(-13*var(--u))}
+#menu .br.sm ul li:nth-child(n+3){display:none}#menu .br{overflow:hidden}#menu .br .bx{flex:none;transform-origin:0 0}
