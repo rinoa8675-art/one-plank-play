@@ -1,4 +1,4 @@
-# 외나무다리 · One Plank
+# BRUTAL DARK
 
 ▶ https://rinoa8675-art.github.io/one-plank-play/
 

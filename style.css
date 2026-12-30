@@ -50,13 +50,29 @@ button:focus-visible{outline:1px solid var(--bone);outline-offset:6px}
 #tip.on{opacity:1}
 #skip{right:calc(env(safe-area-inset-right) + 2.4*var(--u));bottom:calc(env(safe-area-inset-bottom) + 1.6*var(--u));font-size:clamp(12px,calc(1.45*var(--u)),16px);color:var(--dim);opacity:0;transition:opacity .8s;pointer-events:none}
 #skip.on{opacity:1}
+/* the clip behind the title */
+#clip{inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;opacity:0;transition:opacity .5s;pointer-events:none;background:#000}#clip.on{opacity:1}
+/* the lesson's card */
+#les{left:calc(env(safe-area-inset-left) + 2.4*var(--u));top:calc(env(safe-area-inset-top) + 2.4*var(--u));display:flex;flex-direction:column;align-items:flex-start;gap:calc(.7*var(--u));padding:calc(1.2*var(--u)) calc(1.6*var(--u)) calc(.4*var(--u));background:#000000a0;border-left:3px solid var(--bone);opacity:0;pointer-events:none;transition:opacity .35s,border-color .2s;width:calc(31*var(--u));min-width:236px;box-sizing:border-box}
+#les.on{opacity:1}#les.ok{border-color:#8fae6b}#les .ic{display:flex;gap:calc(.6*var(--u));flex:none}#les svg{height:clamp(46px,calc(7.4*var(--u)),96px);width:auto;overflow:visible;fill:none;stroke:var(--bone);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#les .hd{display:flex;align-items:center;gap:.6em;white-space:nowrap}#les small{color:var(--dim);font-size:clamp(12px,calc(1.4*var(--u)),17px);font-variant-numeric:tabular-nums}#les b{font-weight:900;font-size:clamp(18px,calc(2.7*var(--u)),34px);line-height:1.25}
+#les .n i{display:inline-block;width:.62em;height:.62em;border-radius:50%;border:1.5px solid var(--bone);margin-right:.32em;box-sizing:border-box}#les .n i.on{background:var(--bone)}#les.ok .n i{background:#8fae6b;border-color:#8fae6b}
+#les p{margin:.1em 0 0;font-size:clamp(14px,calc(1.8*var(--u)),23px);line-height:1.35;word-break:keep-all}
+#les .sk{pointer-events:auto;color:var(--dim);font-size:clamp(12px,calc(1.4*var(--u)),17px);min-height:44px;padding:0;white-space:nowrap}
+#les .f{fill:var(--bone);stroke:none;opacity:0}#les text{fill:var(--bone);stroke:none;font:700 17px system-ui,sans-serif;text-anchor:middle}#les .d{stroke-dasharray:2 5;opacity:.5}#les .dot{fill:var(--bone);stroke:none;opacity:0}
+#les .f.a,#les .k.a{animation:la 1.8s infinite}#les .f.b,#les .k.b{animation:la 1.8s .9s infinite}#les .k.on{animation:la 1.8s infinite}#les .k.a,#les .k.b,#les .k.on{--o:1}
+@keyframes la{0%,8%{opacity:var(--o,0);fill-opacity:0}14%,38%{opacity:1;fill-opacity:.55}48%,100%{opacity:var(--o,0);fill-opacity:0}}#les .f{fill-opacity:1}#les .k{fill:var(--bone);fill-opacity:0}
+#les .ax{animation:lx 1.8s infinite}#les .ay{animation:ly 1.8s infinite}@keyframes lx{0%,10%{transform:translateX(-8px);opacity:0}30%,60%{transform:none;opacity:1}100%{opacity:0}}@keyframes ly{0%,10%{transform:translateY(8px);opacity:0}30%,60%{transform:none;opacity:1}100%{opacity:0}}
+#les .dot{animation:ltap 1.8s infinite;transform-box:fill-box;transform-origin:center}#les .dot.b{animation-delay:.9s}#les .in{animation-name:lin}#les .out{animation-name:lout}#les .up{animation-name:lup}#les .down{animation-name:ldn}#les .l{--s:1}#les .r{--s:-1}
+@keyframes ltap{0%,6%{opacity:0;transform:scale(1.7)}14%,24%{opacity:1;transform:scale(1)}40%,100%{opacity:0;transform:scale(1.4)}}@keyframes lin{0%,4%{opacity:0;transform:translateX(calc(var(--s)*-9px))}12%{opacity:1;transform:translateX(calc(var(--s)*-9px))}34%{opacity:1;transform:translateX(calc(var(--s)*12px))}46%,100%{opacity:0;transform:translateX(calc(var(--s)*12px))}}
+@keyframes lout{0%,4%{opacity:0;transform:translateX(calc(var(--s)*9px))}12%{opacity:1;transform:translateX(calc(var(--s)*9px))}34%{opacity:1;transform:translateX(calc(var(--s)*-14px))}46%,100%{opacity:0;transform:translateX(calc(var(--s)*-14px))}}@keyframes lup{0%,4%{opacity:0;transform:translateY(10px)}12%{opacity:1;transform:translateY(10px)}34%{opacity:1;transform:translateY(-13px)}46%,100%{opacity:0;transform:translateY(-13px)}}@keyframes ldn{0%,4%{opacity:0;transform:translateY(-12px)}12%{opacity:1;transform:translateY(-12px)}26%,44%{opacity:1;transform:translateY(10px)}50%,100%{opacity:0;transform:translateY(10px)}}
+#les .ph{transform-box:fill-box;transform-origin:center}#les .tl{animation:ltl 2.4s ease-in-out infinite}#les .tb{animation:ltb 2s ease-in-out infinite}@keyframes ltl{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}@keyframes ltb{0%,30%,100%{transform:none}60%,80%{transform:translateY(4px) scaleY(.62)}}
 /* title and other sheets */
 #menu{inset:0;opacity:0;pointer-events:none;transition:opacity .5s}
 #menu.on{opacity:1;pointer-events:auto}
 #menu .t{position:absolute;left:calc(env(safe-area-inset-left) + 7*var(--u));top:50%;transform:translateY(-50%);width:calc(46*var(--u))}
-#menu h1{font-weight:900;font-size:calc(9.6*var(--u));line-height:1;margin:0;letter-spacing:-.02em;white-space:nowrap}
-html[lang=en] #menu h1{font-size:calc(9*var(--u))}
-#menu .log{height:2px;background:var(--bone);margin:calc(1.5*var(--u)) calc(-8*var(--u)) calc(1.6*var(--u));transform-origin:0 0;opacity:.85}
+#menu h1{font-weight:900;font-size:calc(8.3*var(--u));line-height:.92;margin:0;letter-spacing:-.01em;width:min-content}
+#menu .log{height:2px;background:var(--bone);margin:calc(1.5*var(--u)) 0 calc(1.6*var(--u));width:calc(33*var(--u));transform-origin:0 0;opacity:.85}
 #menu .tag{color:var(--dim);font-size:clamp(14px,calc(1.9*var(--u)),24px);margin:0 0 calc(3.4*var(--u))}
 #menu .t button{display:block;min-height:44px;padding:calc(.35*var(--u)) 0;font-size:clamp(18px,calc(2.7*var(--u)),36px);font-weight:900}
 #menu .t button.m{font-weight:500;font-size:clamp(15px,calc(1.8*var(--u)),23px);display:inline-block;margin-right:calc(2.6*var(--u));color:var(--dim)}
