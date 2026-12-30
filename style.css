@@ -51,6 +51,7 @@ button:focus-visible{outline:1px solid var(--bone);outline-offset:6px}
 #tip.on{opacity:1}
 #skip{right:calc(env(safe-area-inset-right) + 2.4*var(--u));bottom:calc(env(safe-area-inset-bottom) + 1.6*var(--u));font-size:clamp(12px,calc(1.45*var(--u)),16px);color:var(--dim);opacity:0;transition:opacity .8s;pointer-events:none}
 #skip.on{opacity:1}
+#skip.b{padding:.55em 1.1em;border:1px solid currentColor;color:var(--ink,#ddd6c4);font-size:clamp(14px,calc(1.7*var(--u)),19px);background:#0008;transition:opacity .25s}
 /* the clip behind the title */
 #clip{inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;opacity:0;transition:opacity .5s;pointer-events:none;background:#000}#clip.on{opacity:1}#stage:has(#clip.on) #c{visibility:hidden}
 /* the lesson's card */
