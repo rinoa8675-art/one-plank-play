@@ -143,3 +143,8 @@ button:focus-visible{outline:1px solid var(--bone);outline-offset:6px}
 #cue .l.go,#cue .r.go,#cue .r.g,#cue .l.g{top:calc(-11*var(--u))}#stage:has(#les *) #cue .l.go,#stage:has(#les *) #cue .l.g{top:calc(12.5*var(--u))}
 #stage:has(#les *) #cue .c.go{top:calc(-13*var(--u))}
 #menu .br.sm ul li:nth-child(n+3){display:none}#menu .br{overflow:hidden}#menu .br .bx{flex:none;transform-origin:0 0}
+
+#gnd{left:50%;bottom:calc(env(safe-area-inset-bottom) + 2*var(--u) + max(4.6*var(--u),32px));transform:translateX(-50%);display:flex;align-items:center;gap:calc(.5*var(--u));pointer-events:none;opacity:0;transition:opacity .25s}#gnd.on{opacity:1}#stage:has(#menu.on .p) #gnd{opacity:0;transition:none}
+#gnd i{display:block;width:clamp(8px,calc(1.25*var(--u)),15px);height:clamp(3px,calc(.36*var(--u)),5px);background:#ffffff40;box-shadow:0 0 4px #000}#gnd .me,#gnd .op{height:clamp(8px,calc(1.25*var(--u)),15px);border-radius:50%}#gnd .me{background:var(--bone)}#gnd .op{background:#e7583f}
+#gnd.low .me{animation:gl .7s ease-in-out infinite;box-shadow:0 0 0 3px #ff4a2a}#gnd.pin .op{animation:gl .7s ease-in-out infinite;background:#f2c36b}@keyframes gl{50%{transform:scale(1.55)}}#gnd.mv .me,#gnd.mv .op{animation:gm .3s ease-out}@keyframes gm{0%{transform:scale(1.9)}100%{transform:none}}
+#pads.one #padL{visibility:hidden}#stage:has(#cue .c) #tip{opacity:0}
