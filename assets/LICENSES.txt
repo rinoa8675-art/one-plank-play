@@ -15,7 +15,9 @@ ONE PLANK - third-party notices
 6. Minimal AgX implementation (MIT) - Copyright (c) 2024 Missing Deadlines (Benjamin Wrensch)
 7. mulberry32, by Tommy Ettinger - public domain
 
-8. Noto Serif KR, Noto Serif SC (SIL Open Font License 1.1), cut down to the words of this game.
+8. The bucket of water is made from a recording of water by Yuval, from the env_sounds mod of minetest_game - CC0 1.0 (public domain)
+
+9. Noto Serif KR, Noto Serif SC (SIL Open Font License 1.1), cut down to the words of this game.
 
 --- MIT License (1-6) ---
 
