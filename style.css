@@ -179,3 +179,5 @@ html[lang=en] #turn b{font-size:clamp(13px,calc(1.8*var(--u)),24px);letter-spaci
 #gnd.up b{animation:gu 1.3s ease-out}#gnd.dn b{animation:gd 1.3s ease-out}@keyframes gu{0%,55%{transform:scale(1.45);color:#f2c36b}}@keyframes gd{0%,55%{transform:scale(1.45);color:#ff6a4a}}
 #gnd.show{transform:scale(1.35)}
 #menu .t button small{font-size:clamp(13px,.62em,20px);font-weight:500;color:var(--dim);margin-left:.7em}#menu .t .go1{display:flex;align-items:baseline;gap:calc(3.4*var(--u))}#menu .t .go1 .m{margin:0}
+#menu .ck{font-style:normal;font-size:.72em;margin-left:.7em;white-space:nowrap;color:#f2c36b}#menu .ck.ok:before{content:'✓ '}#menu .ck.bad{color:#ff6a4a}
+#menu .rk .acts button{flex:none;white-space:nowrap}#menu .rk .nt{text-wrap:balance;word-break:var(--wb)}
