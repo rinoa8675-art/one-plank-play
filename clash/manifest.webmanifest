@@ -1,0 +1,1 @@
+{ "name": "Brutal Dark 맞부딪치기", "short_name": "맞부딪치기", "start_url": "./index.html", "display": "fullscreen", "orientation": "landscape", "background_color": "#000000", "theme_color": "#000000", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }
