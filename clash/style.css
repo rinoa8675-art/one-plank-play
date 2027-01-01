@@ -195,3 +195,5 @@ html[lang=en] #turn b{font-size:clamp(13px,calc(1.8*var(--u)),24px);letter-spaci
 #pads.t1:not(.t2) .mv.s,#pads.t1 .mv.s.r,#pads.t0 .mv{display:none}.bt{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 13*var(--u));width:46px;height:46px;margin-left:-23px;opacity:0;transition:opacity .2s;pointer-events:none}.bt.on{opacity:1}.bt i,.bt b{position:absolute;inset:0;border-radius:50%;border:3px solid #ff6a4d}.bt b{border:0;background:#ff6a4d;opacity:.5;inset:9px}.bt.me i{border-color:#ffcf7d}.bt.me b{background:#ffcf7d}
 
 .bsk{right:auto;bottom:auto;left:50%;top:calc(env(safe-area-inset-top) + 1.2*var(--u));transform:translateX(-50%);min-height:38px;opacity:.85}
+/* he comes from below as well: nothing may lie there */
+#hud.rly{bottom:auto;top:calc(env(safe-area-inset-top) + 2.6*var(--u));gap:max(calc(34*var(--u)),200px)}
