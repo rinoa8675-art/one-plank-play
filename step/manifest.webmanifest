@@ -1,0 +1,1 @@
+{ "name": "Brutal Dark 지하 격투장", "short_name": "지하 격투장", "start_url": "./index.html", "display": "fullscreen", "orientation": "landscape", "background_color": "#000000", "theme_color": "#000000", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }
