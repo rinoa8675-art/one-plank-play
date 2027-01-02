@@ -183,3 +183,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+----------------------------------------------------------------
+The body below the chin (assets/body.bin, assets/tex/body_n.webp) is made
+from the base mesh, targets and weights of MakeHuman
+(https://github.com/makehumancommunity/makehuman), which its authors have
+released under CC0 1.0 Universal. Only those assets were used, and none of
+the program.
